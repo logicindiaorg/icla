@@ -1,0 +1,7 @@
+https://github.com/StrawberryMaster/wayback-machine-downloader
+
+~/wayback-machine-downloader/bin/wayback_machine_downloader --page-requisites  -t 20110507131754 http://ali.cmi.ac.in/icla2009/prog.html > prog.log
+~/wayback-machine-downloader/bin/wayback_machine_downloader --page-requisites  -t 20110507131754 http://ali.cmi.ac.in/icla2009/speak.html > speak.log
+~/wayback-machine-downloader/bin/wayback_machine_downloader --page-requisites  -t 20110507131754 http://ali.cmi.ac.in/icla2009/social.html > social.log
+~/wayback-machine-downloader/bin/wayback_machine_downloader --page-requisites  -t 20110507131754 http://ali.cmi.ac.in/icla2009/alogic.html > alogic.log
+~/wayback-machine-downloader/bin/wayback_machine_downloader --page-requisites  -t 20110507131754 http://ali.cmi.ac.in/icla2009/submit.html > submit.log

@@ -1,0 +1,12 @@
+﻿*.txt
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.py
+*.csv
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
