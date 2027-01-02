@@ -4,6 +4,7 @@
 <head>
 	<title>ICLA 2011</title>
 	<link rel="stylesheet" href="style/style.css">
+	<script src="missing-links.js" type="text/javascript"></script>
 </head>
 
 <body>
@@ -23,7 +24,7 @@
 				<p>
 					ALI, the <a href="https://logicindia.org/" target="_blank" rel="noopener noreferrer">Association for Logic in
 						India</a>, announces the fourth edition of its biennial International
-					Conference on Logic and its Applications (ICLA), to be held at <a href="http://www.du.ac.in/">Delhi
+					Conference on Logic and its Applications (ICLA), to be held at <a href="http://www.du.ac.in/" target="_blank" rel="noopener noreferrer">Delhi
 						University</a>, from <em>January 9 to
 						11, 2011.</em>
 				</p>
@@ -43,7 +44,7 @@
 					being planned. Details of these workshops will be posted on the conference
 					website in due course. Visit the <a href="https://logicindia.org/" target="_blank" rel="noopener noreferrer">ALI page</a> for information on past
 					events,
-					and the <a href="http://ali.cmi.ac.in/icla2009/">ICLA 2009 website</a>
+					and the <a href="https://logicindiaorg.github.io/icla/icla2009/" target="_blank" rel="noopener noreferrer">ICLA 2009 website</a>
 					for details of the previous ICLA.
 				</p>
 
@@ -119,7 +120,7 @@
 
 				<ul id="flash">
 					<li class="head-tail">
-						<a href="https://archive.illc.uva.nl/LogICCCMeetsIndia/">LogICCC Meets
+						<a href="https://archive.illc.uva.nl/LogICCCMeetsIndia/" target="_blank" rel="noopener noreferrer">LogICCC Meets
 							India</a>
 					</li>
 				</ul>
@@ -165,19 +166,7 @@
 
 		</div>
 	</div>
-	<script>
-  (function () {
-    const params = new URLSearchParams(window.location.search);
-    const missing = params.get("missing");
-    if (missing) {
-      alert(
-        "Sorry, '" + missing + "' is not available.\n\n" 
-      );
-      // Clean the URL so refreshing doesn't re-trigger the alert
-      window.history.replaceState({}, document.title, window.location.pathname);
-    }
-  })();
-</script>
+
 
 </body>
 
